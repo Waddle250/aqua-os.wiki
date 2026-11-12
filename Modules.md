@@ -3,7 +3,7 @@ There are a couple of modules used for Aqua OS. These are basic and easy to unde
 ## Draw Module
 Used for drawing things on the screen.
 
-##  `draw.DrawPixel(x, y, colorindex)`
+###  `draw.DrawPixel(x, y, colorindex)`
 
 * x: the x position of the drawn pixel
 * y: the y position of the drawn level
