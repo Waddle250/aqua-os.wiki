@@ -5,6 +5,13 @@ Used for drawing things on the screen.
 
 ###  `draw.DrawPixel(x, y, colorindex)`
 
-* x: the x position of the drawn pixel
-* y: the y position of the drawn level
-* colorindex: color index of 1-9 for all the colors I added 
+* `x`: the x position of the drawn pixel
+* `y`: the y position of the drawn level
+* `colorindex`: color index of 1-9 for all the colors I added 
+
+## Print Module
+
+### `writeLine(sentence, color)`
+
+* `sentence`: The string you want to print
+* `color`: the color you want to print expressed as a bit like `0x0F`
